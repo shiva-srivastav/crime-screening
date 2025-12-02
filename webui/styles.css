@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+button {
+  margin: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.form-row label {
+  min-width: 110px;
+}
+
+input[type="text"], select {
+  padding: 4px;
+}
+
+#output {
+  background: #222;
+  color: #0f0;
+  padding: 10px;
+  border-radius: 6px;
+  max-height: 400px;
+  overflow-y: auto;
+}

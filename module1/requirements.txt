@@ -1,0 +1,17 @@
+# Core web framework + API server
+fastapi
+uvicorn[standard]
+
+# HTTP calls to external APIs (FBI, RandomUser, etc.)
+requests
+
+# MySQL + Redis
+mysql-connector-python
+redis
+
+# Elasticsearch client
+elasticsearch
+
+# Excel + data handling
+pandas
+openpyxl

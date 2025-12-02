@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crime Screening UI</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <h1>🕵️ Crime Screening System</h1>
+
+  <section class="panel">
+    <h2>Module 1 – Data Ingest</h2>
+    <button id="btnFetchCriminals">Fetch / Update Criminals (FBI → Excel)</button>
+    <button id="btnLoadCriminalsMySQL">Load criminals.xlsx → MySQL</button>
+    <br /><br />
+    <button id="btnFetchGoodPeople">Fetch / Update Good People (RandomUser → Excel)</button>
+    <button id="btnLoadGoodPeopleMySQL">Load good_people.xlsx → MySQL</button>
+  </section>
+
+  <section class="panel">
+    <h2>Module 3 – Redis Sync & Screening</h2>
+    <button id="btnSyncRedis">Sync MySQL → Redis</button>
+
+    <div class="form-row">
+      <label>Criminal UID:</label>
+      <input type="text" id="inputCriminalUid" />
+      <button id="btnCheckCriminal">Check Criminal</button>
+    </div>
+
+    <div class="form-row">
+      <label>Good external_id:</label>
+      <input type="text" id="inputGoodExtId" />
+      <button id="btnCheckGood">Check Good Person</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Module 4 – Elasticsearch Search</h2>
+    <button id="btnEsReindex">Reindex Criminals into Elasticsearch</button>
+
+    <div class="form-row">
+      <label>Search name (fuzzy):</label>
+      <input type="text" id="inputEsName" />
+      <label>Nationality (optional):</label>
+      <input type="text" id="inputEsNat" />
+      <button id="btnEsSearch">ES Search</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>MySQL FULLTEXT Search (name + crimes)</h2>
+    <div class="form-row">
+      <label>Query:</label>
+      <input type="text" id="inputFtQuery" />
+      <label>Mode:</label>
+      <select id="selectFtMode">
+        <option value="natural">natural</option>
+        <option value="boolean">boolean</option>
+      </select>
+      <button id="btnFtSearch">MySQL FULLTEXT Search</button>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Result</h2>
+    <pre id="output"></pre>
+  </section>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
